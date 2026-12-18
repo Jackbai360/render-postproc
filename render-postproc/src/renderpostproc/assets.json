@@ -1,0 +1,594 @@
+{
+ "root": "/data/render-postproc",
+ "models": {
+  "m0": {
+   "path": "@models/w0.bin",
+   "bytes": 95628359,
+   "sha256": "6726825d0af5f729cebd5821db510b11b1cfad8faad88a03f1befd49fb9129b2"
+  },
+  "m1": {
+   "path": "@models/w1.bin",
+   "bytes": 51235320,
+   "sha256": "bec6519f66ea534e953026b4ae2c65553c17bf105611c746d904657e5860a5e2"
+  },
+  "s0": {
+   "path": "@models/s0/config.json",
+   "bytes": 1680,
+   "sha256": "649ba4afbaa11ee730b14ad5e31bd50f2e2d5be661a291e31a91512510dba8d9"
+  },
+  "s1": {
+   "path": "@models/s0/pytorch_model.bin",
+   "bytes": 14957601,
+   "sha256": "027ed78d8ff9c535df5a66361c92b9673cca3cb923cbeb8c5802385b6b93194c"
+  }
+ },
+ "sensors": {
+  "2": "camera_front_wide_120fov",
+  "3": "camera_cross_left_120fov",
+  "4": "camera_cross_right_120fov",
+  "7": "camera_rear_tele_30fov",
+  "1": "camera_front_tele_30fov",
+  "5": "camera_rear_left_70fov",
+  "6": "camera_rear_right_70fov"
+ },
+ "scenes": {
+  "pai_093330bd": {
+   "label": "Expressway main lane",
+   "files": {
+    "render": {
+     "path": "work/multiscene-review/pai_093330bd/render.mp4",
+     "bytes": 91062368,
+     "sha256": "91e47448b0147bba45cdf0da9fec68ec2fc380393c44053311ad5d543c9b7a3c"
+    },
+    "gt1": {
+     "base": "gt",
+     "path": "pai_093330bd/1.itar",
+     "sha256": "0e7c616ec0fa97a27cec729877d8a6e8bd866b33bc0a817350243979b7e5167d",
+     "md5": "2c55023848abedea629af477c11c61bf",
+     "bytes": 153930752
+    },
+    "gt2": {
+     "path": "work/multiscene-review/pai_093330bd/capture.itar",
+     "bytes": 136134656,
+     "sha256": "250e24b898aa6cb9936c773640b060ccbf3d5c55dc3c20620d9d92ade92deb15",
+     "md5": "9c9d88416fb96c0ab3311b0724e9b58b"
+    },
+    "gt3": {
+     "base": "gt",
+     "path": "pai_093330bd/3.itar",
+     "sha256": "23020c87f83eda717d0d0db2744a25c7b7b8d3d28c2b0cad2dc6ccb7a7d3286d",
+     "md5": "407859b50bbafc774d3152052b447ea5",
+     "bytes": 152877056
+    },
+    "gt4": {
+     "base": "gt",
+     "path": "pai_093330bd/4.itar",
+     "sha256": "cc598e33e77ad78b6ad699b5325a1de0bfef815a2b2bcf63165ae39a1768ea38",
+     "md5": "47b9b3b3f30d4cdb314b6a1e302b33b2",
+     "bytes": 156829184
+    },
+    "gt5": {
+     "base": "gt",
+     "path": "pai_093330bd/5.itar",
+     "sha256": "15458b79a459240db5eb33c7021c5dc0dcf7280d5814adf25567ff4026f774c5",
+     "md5": "d4e8f6378b87727b47458e40d0f3dd6a",
+     "bytes": 145646592
+    },
+    "gt6": {
+     "base": "gt",
+     "path": "pai_093330bd/6.itar",
+     "sha256": "72d8f05e02b5844a7489ea1ea86c59616a2ff2841f4bb812a215e5b2996f8405",
+     "md5": "42ebd4380d89e3c251b4eedcc5fd3277",
+     "bytes": 168328192
+    },
+    "gt7": {
+     "base": "gt",
+     "path": "pai_093330bd/7.itar",
+     "sha256": "0851dbf6c17427d2ba28fac092cd4d41d0467e37693d9588046503894226079d",
+     "md5": "f981ce2f78daa21e6d436a67be1f6c35",
+     "bytes": 154361344
+    },
+    "cam2": {
+     "path": "outputs/pinhole-tuned/pai_093330bd/A-无损RGB.mp4",
+     "sha256": "4274118ab8495d26ab95c5723bae3f095b99dd096cedaff7bc45d01d7c420e13",
+     "bytes": 188960976
+    },
+    "cam3": {
+     "path": "outputs/pool-six/pai_093330bd/Camera3-A-无损RGB.mp4",
+     "sha256": "7b96234b83b44fc30058d2ce6a010ccb4620fc217e8ab891be2201ff1e055107",
+     "bytes": 205207047
+    },
+    "cam4": {
+     "path": "outputs/pool-six/pai_093330bd/Camera4-A-无损RGB.mp4",
+     "sha256": "6b6c42e56afe42189a6bd151095a1a5b21adea8a77ac917c9bcaafb01c26eb59",
+     "bytes": 217016432
+    },
+    "cam7": {
+     "path": "outputs/pool-six/pai_093330bd/Camera7-A-无损RGB.mp4",
+     "sha256": "2a2b5c195bb78705b025199ed12d7c156308d1853520a4ed7f72e07770e9e752",
+     "bytes": 210604836
+    },
+    "cam1": {
+     "path": "outputs/pool-six/pai_093330bd/Camera1-A-无损RGB.mp4",
+     "sha256": "5daba6986c083343c751ed02e1dd71c991756a0c58f4858388c873610a6c93f5",
+     "bytes": 209500463
+    },
+    "cam5": {
+     "path": "outputs/pool-six/pai_093330bd/Camera5-A-无损RGB.mp4",
+     "sha256": "8186bcfb854bf4ebf7db89fea2aaa0a2277b2a78064dd8187236dc9ee4c5b749",
+     "bytes": 205792224
+    },
+    "cam6": {
+     "path": "outputs/pool-six/pai_093330bd/Camera6-A-无损RGB.mp4",
+     "sha256": "f20c87c5b609d0af1eaab509b1f4b1861b58516ae713246b9816b02993f37dad",
+     "bytes": 216506423
+    }
+   }
+  },
+  "pai_100ae358": {
+   "label": "Backlit expressway",
+   "files": {
+    "render": {
+     "path": "work/independent-eval/pai_100ae358/render.mp4",
+     "bytes": 99492537,
+     "sha256": "a6cd5a921c8f8b9fdc6db2a8d0bd0be823f18653bb43cca0f764981ab4ef32db"
+    },
+    "gt1": {
+     "base": "gt",
+     "path": "pai_100ae358/1.itar",
+     "sha256": "d280ff4a1eb190ee52271e4a968ad2bdc0997f29ee478ca613fa8fe2fa194102",
+     "md5": "f92dc42b0a3374d4c471b0ba5aabe9a4",
+     "bytes": 149221376
+    },
+    "gt2": {
+     "path": "work/independent-eval/pai_100ae358/capture.itar",
+     "bytes": 122412544,
+     "sha256": "15966328376fb13a16d6a5b4cf4fc601daef9de485758efb4799ea73cfd9d96a",
+     "md5": "fa632ec66eb17584528ca291b03e5248"
+    },
+    "gt3": {
+     "base": "gt",
+     "path": "pai_100ae358/3.itar",
+     "sha256": "a76ce4df7eda058b49510a7e3e24e906d78ce3eb1d1e629ff9fed00273121764",
+     "md5": "8e74035cb710899c57b2ab506d81b32d",
+     "bytes": 142913536
+    },
+    "gt4": {
+     "base": "gt",
+     "path": "pai_100ae358/4.itar",
+     "sha256": "2cda443ed56f792c36c73b634fcb74966156a8b8f9d82e25f03ffacc536bb58a",
+     "md5": "902fab284c99798c1c17d8201d55e982",
+     "bytes": 162420736
+    },
+    "gt5": {
+     "base": "gt",
+     "path": "pai_100ae358/5.itar",
+     "sha256": "e757de8d21197e08549374d50eb9c10d48bfc18faa0483c475ef06d4b68dc458",
+     "md5": "4eac7556de1b8a45d3938296860368fa",
+     "bytes": 166782464
+    },
+    "gt6": {
+     "base": "gt",
+     "path": "pai_100ae358/6.itar",
+     "sha256": "69d0766bd73cdabc6585d3a1d9706b4efb2303ef48b986426bbdf562be49fd4b",
+     "md5": "e97da65a3170538432f88f990c42aa3c",
+     "bytes": 156502016
+    },
+    "gt7": {
+     "base": "gt",
+     "path": "pai_100ae358/7.itar",
+     "sha256": "40330034d3818ba2bd77ea2501f98d06306ec79546097da5d43847680c25696f",
+     "md5": "0b34fe8e407b30fdea768360c552cfdd",
+     "bytes": 117455872
+    },
+    "cam2": {
+     "path": "outputs/pinhole-tuned/pai_100ae358/A-无损RGB.mp4",
+     "sha256": "aae534af37214ef88f94b7b3c477c599332e6643fe88261af1bab7f47a9a87ba",
+     "bytes": 179157679
+    },
+    "cam3": {
+     "path": "outputs/pool-six/pai_100ae358/Camera3-A-无损RGB.mp4",
+     "sha256": "8cc6ddfa3670ae84a3b1b64a5ff3664611f19d64b59b2513b7fb461031372bbc",
+     "bytes": 208909645
+    },
+    "cam4": {
+     "path": "outputs/pool-six/pai_100ae358/Camera4-A-无损RGB.mp4",
+     "sha256": "047b3d5b550cf1a112489a87b8a40be7c0bf37ae3f232ba10e36572dde3cc826",
+     "bytes": 206120857
+    },
+    "cam7": {
+     "path": "outputs/pool-six/pai_100ae358/Camera7-A-无损RGB.mp4",
+     "sha256": "bda28f8da0b968e297dc5bd4098285fd94288d2626740deed355e96d376d171f",
+     "bytes": 218179129
+    },
+    "cam1": {
+     "path": "outputs/pool-six/pai_100ae358/Camera1-A-无损RGB.mp4",
+     "sha256": "3f7479326df00033a72d089af58f83dae4e02f400e73ee516bfa32367842643e",
+     "bytes": 203442226
+    },
+    "cam5": {
+     "path": "outputs/pool-six/pai_100ae358/Camera5-A-无损RGB.mp4",
+     "sha256": "cc341860dce1191875a1a5482d8b995be82ebd8e15a840ea0273ab3d96f6cac9",
+     "bytes": 214549415
+    },
+    "cam6": {
+     "path": "outputs/pool-six/pai_100ae358/Camera6-A-无损RGB.mp4",
+     "sha256": "082ec6ab54ed800db4f23746d83bd621cd12c9371454413040bb507a1e1834ad",
+     "bytes": 212341544
+    }
+   }
+  },
+  "pai_78a66b10": {
+   "label": "Tree-lined intersection",
+   "files": {
+    "render": {
+     "path": "work/multiscene-review/pai_78a66b10/render.mp4",
+     "bytes": 116683307,
+     "sha256": "8bdc61691e585bc175cb2e160bd45b4e887844f60de41395caa54d9296e621d5"
+    },
+    "gt1": {
+     "base": "gt",
+     "path": "pai_78a66b10/1.itar",
+     "sha256": "903cb099817e2a5d835768dd0ef09b3e62260035d25764f1367a0457ab3c5f9c",
+     "md5": "6267713a8df5c71011c69b8e73cdd08b",
+     "bytes": 285013504
+    },
+    "gt2": {
+     "path": "work/multiscene-review/pai_78a66b10/capture.itar",
+     "bytes": 177851904,
+     "sha256": "f87a53c9303f5e32a88d046025080f6b566db63b389283201621f606e9f5f17f",
+     "md5": "8b767d1ad18d64ff1597db2df553b5cb"
+    },
+    "gt3": {
+     "base": "gt",
+     "path": "pai_78a66b10/3.itar",
+     "sha256": "999983c1813494c06eb71978917437b17da6141b6a87245b7c1eb48596a1c42b",
+     "md5": "6d8e3f192ac82f0ed249b62b9a42d271",
+     "bytes": 247709696
+    },
+    "gt4": {
+     "base": "gt",
+     "path": "pai_78a66b10/4.itar",
+     "sha256": "7b3979ef1030d82443a07ac55353e56fb04b4511a3da29d25a4548642be4d6c2",
+     "md5": "e332a526272435edc6f7ab25f6ea1c82",
+     "bytes": 173622784
+    },
+    "gt5": {
+     "base": "gt",
+     "path": "pai_78a66b10/5.itar",
+     "sha256": "a752aaeb84089ca367eb7289609aa440e2533c00261b6843acae6315cf15a3ac",
+     "md5": "ad2d8d7ebdf2fc641e1e022399844e18",
+     "bytes": 287133184
+    },
+    "gt6": {
+     "base": "gt",
+     "path": "pai_78a66b10/6.itar",
+     "sha256": "1e0fdbbb7e95424fb3b90d95d11fb2711335c1eeee08350dc26d29b0b43df468",
+     "md5": "9b45eb8a2897690552570fbc84880dfb",
+     "bytes": 291823616
+    },
+    "gt7": {
+     "base": "gt",
+     "path": "pai_78a66b10/7.itar",
+     "sha256": "c94802cde84a84b072ab690c2c60f3fc5feaa3097f68a9f8971d1ecce1743b65",
+     "md5": "412a56ea545d7b17b35f67846728287b",
+     "bytes": 344917504
+    },
+    "cam2": {
+     "path": "outputs/pinhole-tuned/pai_78a66b10/A-无损RGB.mp4",
+     "sha256": "4be5f4507a5bf860e2545de5348b656f37c95cd41cc4fbcdf0159ad79e197146",
+     "bytes": 202564296
+    },
+    "cam3": {
+     "path": "outputs/pool-six/pai_78a66b10/Camera3-A-无损RGB.mp4",
+     "sha256": "621a850cc837033d8f53511258707551d2b4f8409234fcd6d08fb972959d3724",
+     "bytes": 258285933
+    },
+    "cam4": {
+     "path": "outputs/pool-six/pai_78a66b10/Camera4-A-无损RGB.mp4",
+     "sha256": "50c4840c432e021308d059cb9497e51a5ef4f03ccd52ee36c6b137a673b59298",
+     "bytes": 216864209
+    },
+    "cam7": {
+     "path": "outputs/pool-six/pai_78a66b10/Camera7-A-无损RGB.mp4",
+     "sha256": "a74a5b09c08b4566484d8dca190aa4f2953571247db949ec969d5323ce4c316f",
+     "bytes": 254825368
+    },
+    "cam1": {
+     "path": "outputs/pool-six/pai_78a66b10/Camera1-A-无损RGB.mp4",
+     "sha256": "44387185e6e8e268abd008b097d4361344244f4db90dafee8c3a79ff10def5f1",
+     "bytes": 245022770
+    },
+    "cam5": {
+     "path": "outputs/pool-six/pai_78a66b10/Camera5-A-无损RGB.mp4",
+     "sha256": "b287301d95cd733e45020f7cde499ed65068d1ff08a04f5482dc5b3b224d700f",
+     "bytes": 256108018
+    },
+    "cam6": {
+     "path": "outputs/pool-six/pai_78a66b10/Camera6-A-无损RGB.mp4",
+     "sha256": "44b265a3c33be8f6dccf2f8f3097b8d9524cfb4ad5d19f87b519fd409ca86c08",
+     "bytes": 227199854
+    }
+   }
+  },
+  "pai_80990eb4": {
+   "label": "Urban car-following",
+   "files": {
+    "render": {
+     "path": "work/multiscene-review/pai_80990eb4/render.mp4",
+     "bytes": 110756636,
+     "sha256": "bb86f878565dae07ee39d5510fbbd50ee1f0b827795515d47cbd2ce93900406e"
+    },
+    "gt1": {
+     "base": "gt",
+     "path": "pai_80990eb4/1.itar",
+     "sha256": "f18462d178036588971d8abeba3d54791bbc9f29b46008901ef42bda0f6128e4",
+     "md5": "06839b5cd69e67138e93a9819265628a",
+     "bytes": 235145216
+    },
+    "gt2": {
+     "path": "work/multiscene-review/pai_80990eb4/capture.itar",
+     "bytes": 194851328,
+     "sha256": "0e59d3be78cc216945c33eaa3295dc461658b51c2cf406d8ac2592875feaa22c",
+     "md5": "dfe5c11e7007c3a0a2200721fe026c4f"
+    },
+    "gt3": {
+     "base": "gt",
+     "path": "pai_80990eb4/3.itar",
+     "sha256": "ea5b0de37de6f7d150aa098123d5ee7124eebed0b808d10fed423a77f6a1e6ec",
+     "md5": "dcf56f1c406b03421534d61141eff9ae",
+     "bytes": 195035648
+    },
+    "gt4": {
+     "base": "gt",
+     "path": "pai_80990eb4/4.itar",
+     "sha256": "12787ef57316e4d4f00c0b75ee1aa10d4d80c1541ec8ca1dd73cf11f67bd26bd",
+     "md5": "372d3f4fa4a1c40be99d42b97dd42031",
+     "bytes": 238790656
+    },
+    "gt5": {
+     "base": "gt",
+     "path": "pai_80990eb4/5.itar",
+     "sha256": "e61eacf38e5acd9db606a11a03c7790fe2aecfe669694262369ba50a61463a73",
+     "md5": "d0ad2363b3447ee8ca6b7d5e3fa75c6e",
+     "bytes": 201423872
+    },
+    "gt6": {
+     "base": "gt",
+     "path": "pai_80990eb4/6.itar",
+     "sha256": "41125bbe81bd2ec6f15e0483850a862709b38221454e955eae3fa925e7fc94b3",
+     "md5": "2867239083fa8d5385a36857de42f585",
+     "bytes": 237437952
+    },
+    "gt7": {
+     "base": "gt",
+     "path": "pai_80990eb4/7.itar",
+     "sha256": "ee2dc59969af269cb8ee147a13e8d7a0b683230a72491ab00dd334c4264bb406",
+     "md5": "5e619face5c1009cae6269e254429c61",
+     "bytes": 180248064
+    },
+    "cam2": {
+     "path": "outputs/pinhole-tuned/pai_80990eb4/A-无损RGB.mp4",
+     "sha256": "7282906a965ba1b557349539ad396cef74b35da4eb45a27b39817e58b574f46a",
+     "bytes": 232185492
+    },
+    "cam3": {
+     "path": "outputs/pool-six/pai_80990eb4/Camera3-A-无损RGB.mp4",
+     "sha256": "deab2e7e5982f77ba3501d60b7d6b9aff40e7bfe8ca890bc2f8f391eadd8bd26",
+     "bytes": 238354175
+    },
+    "cam4": {
+     "path": "outputs/pool-six/pai_80990eb4/Camera4-A-无损RGB.mp4",
+     "sha256": "5ef8c8343b454561a6d21ff39a8449fcbeb39c5d8e4ab72b18e2440ad73e0d4e",
+     "bytes": 270037971
+    },
+    "cam7": {
+     "path": "outputs/pool-six/pai_80990eb4/Camera7-A-无损RGB.mp4",
+     "sha256": "35764d20991d67f2697c44fe9b79972bf32d77f43dbf6291eddd6ba6dab348cc",
+     "bytes": 259999990
+    },
+    "cam1": {
+     "path": "outputs/pool-six/pai_80990eb4/Camera1-A-无损RGB.mp4",
+     "sha256": "d2d0e73005f82206a6837c2dea0973b248c5e14b4e5c8e40fec3d8e0e4a0305a",
+     "bytes": 230257402
+    },
+    "cam5": {
+     "path": "outputs/pool-six/pai_80990eb4/Camera5-A-无损RGB.mp4",
+     "sha256": "9b52db32b5936bc219290dee1966f61aa516a4b784d1f1151834d405b77d43e4",
+     "bytes": 228749054
+    },
+    "cam6": {
+     "path": "outputs/pool-six/pai_80990eb4/Camera6-A-无损RGB.mp4",
+     "sha256": "0658a02d89bd7673c1a10e5db9adca16f7a487c1cb48b0dcbc739fabc45587f9",
+     "bytes": 240883352
+    }
+   }
+  },
+  "pai_000da9de": {
+   "label": "Construction access road",
+   "files": {
+    "render": {
+     "path": "work/pinhole-general/inputs/pai_000da9de/render.mp4",
+     "bytes": 76539916,
+     "sha256": "f9d448164770203d4b06028838f7a01e70e79493a2a9da67dc150f392589bf71"
+    },
+    "gt1": {
+     "base": "gt",
+     "path": "pai_000da9de/1.itar",
+     "sha256": "650f502d05d013801f5b67cfc90d51d8f6750f76826b682c3a96f694b91c10cd",
+     "md5": "7dde08825a9d14656ad8a5fdca1cd7c4",
+     "bytes": 149313024
+    },
+    "gt2": {
+     "path": "work/pinhole-general/inputs/pai_000da9de/capture.itar",
+     "bytes": 107267584,
+     "sha256": "379c05f4455108d03274018f05d3702c49d83c6706ebfbe9049ade62e5d48b75",
+     "md5": "579ce95f4e506afaa5627af2cfe8cc18"
+    },
+    "gt3": {
+     "base": "gt",
+     "path": "pai_000da9de/3.itar",
+     "sha256": "bad7bd347a97c8157c64e0ee173715b68d0f7696c92600719ea06bd697a7f3ba",
+     "md5": "4bcb3b9157617995a617348335acb8be",
+     "bytes": 147408896
+    },
+    "gt4": {
+     "base": "gt",
+     "path": "pai_000da9de/4.itar",
+     "sha256": "79ddb31199486fe5098f1c9ad53851e214c25186dd717ec2761da8c71cff530a",
+     "md5": "8d80da5549b3828fd48fa17e01ad935b",
+     "bytes": 154555904
+    },
+    "gt5": {
+     "base": "gt",
+     "path": "pai_000da9de/5.itar",
+     "sha256": "7245953caa0b5d85764be279f339470eedc862e84a476589a9d0d94e01e7ef7a",
+     "md5": "db7042f0c9f155c3bbed08920dbbf536",
+     "bytes": 219446784
+    },
+    "gt6": {
+     "base": "gt",
+     "path": "pai_000da9de/6.itar",
+     "sha256": "b77c81a599062d6fb4b0c1537345d92cdbb10e1bf18e6458bef52b78e25fad7e",
+     "md5": "48bbd87b331b462be76a8083e0cd561e",
+     "bytes": 206872064
+    },
+    "gt7": {
+     "base": "gt",
+     "path": "pai_000da9de/7.itar",
+     "sha256": "1184e75baac881fa3fe5bcc9826ce1aa9fb35102803f56424300e0e3c523c8ea",
+     "md5": "4ef5a2eb4f7b35cf0a6961e0678f046f",
+     "bytes": 230741504
+    },
+    "cam2": {
+     "path": "outputs/pinhole-tuned/pai_000da9de/A-无损RGB.mp4",
+     "sha256": "a9a80856bce686282ff376d91a73802f68436bab8cc76db819de3076e9b1d3e7",
+     "bytes": 194300937
+    },
+    "cam3": {
+     "path": "outputs/pool-six/pai_000da9de/Camera3-A-无损RGB.mp4",
+     "sha256": "c89958ee2fda4b8f430caff867eafedc7431a6080b51248dfa3d61ad7315c770",
+     "bytes": 219098634
+    },
+    "cam4": {
+     "path": "outputs/pool-six/pai_000da9de/Camera4-A-无损RGB.mp4",
+     "sha256": "29d7ce8a76d3fa495db34f6b9cf6d7f0da8d0e60dff63508486c34db304ada72",
+     "bytes": 215730610
+    },
+    "cam7": {
+     "path": "outputs/pool-six/pai_000da9de/Camera7-A-无损RGB.mp4",
+     "sha256": "339f416b9521bd5cde41660661ced981731c95db633b4e21dfda6594d9258aed",
+     "bytes": 236850059
+    },
+    "cam1": {
+     "path": "outputs/pool-six/pai_000da9de/Camera1-A-无损RGB.mp4",
+     "sha256": "0e98e26e51b5bacb6f9f9849e0bbe9845435e85c1da58facfc9b4f7fe9f712e7",
+     "bytes": 212859442
+    },
+    "cam5": {
+     "path": "outputs/pool-six/pai_000da9de/Camera5-A-无损RGB.mp4",
+     "sha256": "c8f69c5c03142636a78ba36eeb69a03b7331329fa7661d5e53faa525fa160312",
+     "bytes": 238113289
+    },
+    "cam6": {
+     "path": "outputs/pool-six/pai_000da9de/Camera6-A-无损RGB.mp4",
+     "sha256": "12ce1bd46ff7b96d90094e59b6413209a98e451817b355b47f08dd1c90ee344a",
+     "bytes": 238595487
+    }
+   }
+  },
+  "pai_5e85c4e3": {
+   "label": "Overcast multi-lane",
+   "files": {
+    "render": {
+     "path": "work/pinhole-general/inputs/pai_5e85c4e3/render.mp4",
+     "bytes": 74642728,
+     "sha256": "3ed51333e73360ba0d3e14bf7202b4f5a0dc2dcc4c96f601829c31a2683980ac"
+    },
+    "gt1": {
+     "base": "gt",
+     "path": "pai_5e85c4e3/1.itar",
+     "sha256": "58d5f78ff2010389b18c9f61e51b7cfa887d728406be9c5634c05e2227b91224",
+     "md5": "2604009f847c252c78f6d289097aa420",
+     "bytes": 162980864
+    },
+    "gt2": {
+     "path": "work/pinhole-general/inputs/pai_5e85c4e3/capture.itar",
+     "bytes": 128993280,
+     "sha256": "c91daacd29545e890c468e4c4d8647c85a914cbadf508de7ca77d2d2fa2ed9d4",
+     "md5": "eb28af8d87ccba1a2dcd520a4d56c790"
+    },
+    "gt3": {
+     "base": "gt",
+     "path": "pai_5e85c4e3/3.itar",
+     "sha256": "663cf340a198378ac3baa497edc1ed2c9f85517c172d050d8930901c146f40a4",
+     "md5": "0ea08558223305b86e6aa1d870798cfc",
+     "bytes": 96289280
+    },
+    "gt4": {
+     "base": "gt",
+     "path": "pai_5e85c4e3/4.itar",
+     "sha256": "e12bc7606601513bf48e86e49d954cf694793b6fc49b8e5be047e2a373f2f17e",
+     "md5": "108e2bbeab0c690d34effe068940832a",
+     "bytes": 216384512
+    },
+    "gt5": {
+     "base": "gt",
+     "path": "pai_5e85c4e3/5.itar",
+     "sha256": "c80c2ce0c77ff8870088c4d8ae62f6dad05a4c80549041cf438ab46910c66071",
+     "md5": "e9c49a2b2ee06159025bb73841e81b38",
+     "bytes": 101511680
+    },
+    "gt6": {
+     "base": "gt",
+     "path": "pai_5e85c4e3/6.itar",
+     "sha256": "8f57621da929c25036fbafc7b22eef71d2f94fdbefaa705cfa09206a21bcf251",
+     "md5": "60a004666c28b05d6448cabef586dbc3",
+     "bytes": 259146752
+    },
+    "gt7": {
+     "base": "gt",
+     "path": "pai_5e85c4e3/7.itar",
+     "sha256": "56094aec42b975d80af502a85678879568902e169077cdc9fab185fe0f7f92c6",
+     "md5": "ca3ed678f8013371f50f45f2b7487e56",
+     "bytes": 186851328
+    },
+    "cam2": {
+     "path": "outputs/pinhole-tuned/pai_5e85c4e3/A-无损RGB.mp4",
+     "sha256": "658fe4aa26a3f6cd5f843f5f10a663ebf5767ef3637b75bcf06806e11a638217",
+     "bytes": 185757416
+    },
+    "cam3": {
+     "path": "outputs/pool-six/pai_5e85c4e3/Camera3-A-无损RGB.mp4",
+     "sha256": "507dcaa350ad2df9dd194dc6e7a43c12646c90f24af48fbaf3439adbfc682855",
+     "bytes": 187901207
+    },
+    "cam4": {
+     "path": "outputs/pool-six/pai_5e85c4e3/Camera4-A-无损RGB.mp4",
+     "sha256": "92a3fd2bce676c8c12e2e5504a18673032d9015f1a6c7f77181b1d26de29d8d5",
+     "bytes": 240164019
+    },
+    "cam7": {
+     "path": "outputs/pool-six/pai_5e85c4e3/Camera7-A-无损RGB.mp4",
+     "sha256": "382c1bf84a58a89ac17b36dac2f8cf1d530aaa7392f2151e4b17bb843f8a28ce",
+     "bytes": 219829377
+    },
+    "cam1": {
+     "path": "outputs/pool-six/pai_5e85c4e3/Camera1-A-无损RGB.mp4",
+     "sha256": "a4d2d621a1f0dd93bffa22def8baf76b2c119ca98e84bd44bdbf8f7f31e4ff2a",
+     "bytes": 167309188
+    },
+    "cam5": {
+     "path": "outputs/pool-six/pai_5e85c4e3/Camera5-A-无损RGB.mp4",
+     "sha256": "d63c06da041de6c309841550834affc758d1f9da680ef643147de9e99c54246a",
+     "bytes": 183280798
+    },
+    "cam6": {
+     "path": "outputs/pool-six/pai_5e85c4e3/Camera6-A-无损RGB.mp4",
+     "sha256": "54c9dda7d8a52986a3b1c9a799dd95de4cc29564a0a297068518c865f3daa74d",
+     "bytes": 244630223
+    }
+   }
+  }
+ }
+}

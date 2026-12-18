@@ -1,0 +1,242 @@
+{
+ "root": "/data/render-postproc",
+ "models": {
+  "m0": {
+   "path": "@models/w0.bin",
+   "bytes": 95628359,
+   "sha256": "6726825d0af5f729cebd5821db510b11b1cfad8faad88a03f1befd49fb9129b2"
+  },
+  "m1": {
+   "path": "@models/w1.bin",
+   "bytes": 51235320,
+   "sha256": "bec6519f66ea534e953026b4ae2c65553c17bf105611c746d904657e5860a5e2"
+  },
+  "s0": {
+   "path": "@models/s0/config.json",
+   "bytes": 1680,
+   "sha256": "649ba4afbaa11ee730b14ad5e31bd50f2e2d5be661a291e31a91512510dba8d9"
+  },
+  "s1": {
+   "path": "@models/s0/pytorch_model.bin",
+   "bytes": 14957601,
+   "sha256": "027ed78d8ff9c535df5a66361c92b9673cca3cb923cbeb8c5802385b6b93194c"
+  }
+ },
+ "scenes": {
+  "pai_093330bd": {
+   "label": "Expressway main lane",
+   "files": {
+    "render": {
+     "path": "work/multiscene-review/pai_093330bd/render.mp4",
+     "bytes": 91062368,
+     "sha256": "91e47448b0147bba45cdf0da9fec68ec2fc380393c44053311ad5d543c9b7a3c"
+    },
+    "capture": {
+     "path": "work/multiscene-review/pai_093330bd/capture.itar",
+     "bytes": 136134656,
+     "sha256": "250e24b898aa6cb9936c773640b060ccbf3d5c55dc3c20620d9d92ade92deb15"
+    },
+    "release": {
+     "path": "outputs/pinhole-tuned/pai_093330bd/A-无损RGB.mp4",
+     "bytes": 188960976,
+     "sha256": "4274118ab8495d26ab95c5723bae3f095b99dd096cedaff7bc45d01d7c420e13"
+    },
+    "fixed": {
+     "path": "outputs/pinhole-general/pai_093330bd/A-无损RGB.mp4",
+     "bytes": 133592635,
+     "sha256": "265e5d7203377c069a3506a0f7f08a1a1db740febba40a8632093b415d3cb9cd"
+    },
+    "preview": {
+     "path": "outputs/pinhole-tuned/pai_093330bd/四路原速.mp4",
+     "bytes": 75166727,
+     "sha256": "6ed387b152b0de7fc902bac56fc8e752fb392fd419b595860398f3bc8c015816"
+    },
+    "crf18": {
+     "path": "outputs/pinhole-tuned/pai_093330bd/crf18.mp4",
+     "bytes": 4606930,
+     "sha256": "7107bedf89e455e6e9530d961c0b25382e3a7fe771fb441b95f57739e580e0f7"
+    }
+   }
+  },
+  "pai_100ae358": {
+   "label": "Backlit expressway",
+   "files": {
+    "render": {
+     "path": "work/independent-eval/pai_100ae358/render.mp4",
+     "bytes": 99492537,
+     "sha256": "a6cd5a921c8f8b9fdc6db2a8d0bd0be823f18653bb43cca0f764981ab4ef32db"
+    },
+    "capture": {
+     "path": "work/independent-eval/pai_100ae358/capture.itar",
+     "bytes": 122412544,
+     "sha256": "15966328376fb13a16d6a5b4cf4fc601daef9de485758efb4799ea73cfd9d96a"
+    },
+    "release": {
+     "path": "outputs/pinhole-tuned/pai_100ae358/A-无损RGB.mp4",
+     "bytes": 179157679,
+     "sha256": "aae534af37214ef88f94b7b3c477c599332e6643fe88261af1bab7f47a9a87ba"
+    },
+    "fixed": {
+     "path": "outputs/pinhole-general/pai_100ae358/A-无损RGB.mp4",
+     "bytes": 138259833,
+     "sha256": "f99672965cf5a121095db3a5c26874f5f95be654ad293de8444bb34a864ebf1f"
+    },
+    "preview": {
+     "path": "outputs/pinhole-tuned/pai_100ae358/四路原速.mp4",
+     "bytes": 78736755,
+     "sha256": "cd5b4a2b0acf46e9f20eeaad801a08e8f3b9dee8be8860e20d161789d7dca893"
+    },
+    "crf18": {
+     "path": "outputs/pinhole-tuned/pai_100ae358/crf18.mp4",
+     "bytes": 5452579,
+     "sha256": "e2b62e1489bb402ebee99250c3e051e8dae6a0cacc93f8e8a2bc47a114692fab"
+    }
+   }
+  },
+  "pai_78a66b10": {
+   "label": "Tree-lined intersection",
+   "files": {
+    "render": {
+     "path": "work/multiscene-review/pai_78a66b10/render.mp4",
+     "bytes": 116683307,
+     "sha256": "8bdc61691e585bc175cb2e160bd45b4e887844f60de41395caa54d9296e621d5"
+    },
+    "capture": {
+     "path": "work/multiscene-review/pai_78a66b10/capture.itar",
+     "bytes": 177851904,
+     "sha256": "f87a53c9303f5e32a88d046025080f6b566db63b389283201621f606e9f5f17f"
+    },
+    "release": {
+     "path": "outputs/pinhole-tuned/pai_78a66b10/A-无损RGB.mp4",
+     "bytes": 202564296,
+     "sha256": "4be5f4507a5bf860e2545de5348b656f37c95cd41cc4fbcdf0159ad79e197146"
+    },
+    "fixed": {
+     "path": "outputs/pinhole-general/pai_78a66b10/A-无损RGB.mp4",
+     "bytes": 187198605,
+     "sha256": "32a50906fd820708718cb5ace3609d44b924dfaf538381dae4112f39db41891f"
+    },
+    "preview": {
+     "path": "outputs/pinhole-tuned/pai_78a66b10/四路原速.mp4",
+     "bytes": 98853894,
+     "sha256": "37b7614c05acf2cea714a8c711d0cc957281cac74973d1bd34e00d8fd41fa99e"
+    },
+    "crf18": {
+     "path": "outputs/pinhole-tuned/pai_78a66b10/crf18.mp4",
+     "bytes": 6978169,
+     "sha256": "83007997e3a41a636b6cfa0714b6b9f5f27cf79200f36c9b0c23485ad0de12db"
+    }
+   }
+  },
+  "pai_80990eb4": {
+   "label": "Urban car-following",
+   "files": {
+    "render": {
+     "path": "work/multiscene-review/pai_80990eb4/render.mp4",
+     "bytes": 110756636,
+     "sha256": "bb86f878565dae07ee39d5510fbbd50ee1f0b827795515d47cbd2ce93900406e"
+    },
+    "capture": {
+     "path": "work/multiscene-review/pai_80990eb4/capture.itar",
+     "bytes": 194851328,
+     "sha256": "0e59d3be78cc216945c33eaa3295dc461658b51c2cf406d8ac2592875feaa22c"
+    },
+    "release": {
+     "path": "outputs/pinhole-tuned/pai_80990eb4/A-无损RGB.mp4",
+     "bytes": 232185492,
+     "sha256": "7282906a965ba1b557349539ad396cef74b35da4eb45a27b39817e58b574f46a"
+    },
+    "fixed": {
+     "path": "outputs/pinhole-general/pai_80990eb4/A-无损RGB.mp4",
+     "bytes": 230791945,
+     "sha256": "6575895f889854abea1fe389ee129a722476672f8b01ef2eb7ec3df286363fe7"
+    },
+    "preview": {
+     "path": "outputs/pinhole-tuned/pai_80990eb4/四路原速.mp4",
+     "bytes": 118426284,
+     "sha256": "5a03f08494b4906c7047f2f0f2c4003f3e1c5e006f3886a380b9a5d45331fdcb"
+    },
+    "crf18": {
+     "path": "outputs/pinhole-tuned/pai_80990eb4/crf18.mp4",
+     "bytes": 7967932,
+     "sha256": "11050fa9b15b435692d7dddb97e598d023d54a45a82e42cf0649e13fa1e41453"
+    },
+    "retained": {
+     "path": "outputs/pinhole-general/pai_80990eb4/narrow/A3-无损RGB.mp4",
+     "bytes": 232185492,
+     "sha256": "7282906a965ba1b557349539ad396cef74b35da4eb45a27b39817e58b574f46a"
+    }
+   }
+  },
+  "pai_000da9de": {
+   "label": "Construction access road",
+   "files": {
+    "render": {
+     "path": "work/pinhole-general/inputs/pai_000da9de/render.mp4",
+     "bytes": 76539916,
+     "sha256": "f9d448164770203d4b06028838f7a01e70e79493a2a9da67dc150f392589bf71"
+    },
+    "capture": {
+     "path": "work/pinhole-general/inputs/pai_000da9de/capture.itar",
+     "bytes": 107267584,
+     "sha256": "379c05f4455108d03274018f05d3702c49d83c6706ebfbe9049ade62e5d48b75"
+    },
+    "release": {
+     "path": "outputs/pinhole-tuned/pai_000da9de/A-无损RGB.mp4",
+     "bytes": 194300937,
+     "sha256": "a9a80856bce686282ff376d91a73802f68436bab8cc76db819de3076e9b1d3e7"
+    },
+    "fixed": {
+     "path": "outputs/pinhole-general/pai_000da9de/A-无损RGB.mp4",
+     "bytes": 148004329,
+     "sha256": "c5491f1e543679bda5410e877671f8c9950e99d6f9fab64f9cc7396443b09d20"
+    },
+    "preview": {
+     "path": "outputs/pinhole-tuned/pai_000da9de/四路原速.mp4",
+     "bytes": 62826139,
+     "sha256": "82e53bb31b228c3df5b9e579fd5841a01e6783e23375ace6f96e1aa8eb4cb65a"
+    },
+    "crf18": {
+     "path": "outputs/pinhole-tuned/pai_000da9de/crf18.mp4",
+     "bytes": 3143697,
+     "sha256": "db67b52712109cb793fae3398fb1f07d883cbaa6db1bc450cc47051e554d23b2"
+    }
+   }
+  },
+  "pai_5e85c4e3": {
+   "label": "Overcast multi-lane",
+   "files": {
+    "render": {
+     "path": "work/pinhole-general/inputs/pai_5e85c4e3/render.mp4",
+     "bytes": 74642728,
+     "sha256": "3ed51333e73360ba0d3e14bf7202b4f5a0dc2dcc4c96f601829c31a2683980ac"
+    },
+    "capture": {
+     "path": "work/pinhole-general/inputs/pai_5e85c4e3/capture.itar",
+     "bytes": 128993280,
+     "sha256": "c91daacd29545e890c468e4c4d8647c85a914cbadf508de7ca77d2d2fa2ed9d4"
+    },
+    "release": {
+     "path": "outputs/pinhole-tuned/pai_5e85c4e3/A-无损RGB.mp4",
+     "bytes": 185757416,
+     "sha256": "658fe4aa26a3f6cd5f843f5f10a663ebf5767ef3637b75bcf06806e11a638217"
+    },
+    "fixed": {
+     "path": "outputs/pinhole-general/pai_5e85c4e3/A-无损RGB.mp4",
+     "bytes": 140338714,
+     "sha256": "45d35ee32531691a57b29ae05b60c6db402dd79f5647641ec125203819a8f985"
+    },
+    "preview": {
+     "path": "outputs/pinhole-tuned/pai_5e85c4e3/四路原速.mp4",
+     "bytes": 69258171,
+     "sha256": "1e95357c49065063688e0e0a5bac4c53239ae01395af8e7cbbca24aa92f1ffc4"
+    },
+    "crf18": {
+     "path": "outputs/pinhole-tuned/pai_5e85c4e3/crf18.mp4",
+     "bytes": 3647865,
+     "sha256": "c8184b116c9df5266452c13eaeda2a29d28ced9fb9321e2e7718f1fa8f29cf88"
+    }
+   }
+  }
+ }
+}

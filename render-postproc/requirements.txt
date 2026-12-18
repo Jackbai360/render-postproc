@@ -1,0 +1,11 @@
+# Python 3.12.13. The lossless encoder is an external FFmpeg executable.
+numpy==2.3.1
+opencv-python-headless==4.10.0.84
+# Install the compatible CUDA build of torch + torchvision first.
+torch==2.11.0
+torchvision==0.26.0
+transformers==4.51.3
+huggingface-hub==0.30.2
+tokenizers==0.21.1
+safetensors==0.5.3
+tqdm==4.67.1

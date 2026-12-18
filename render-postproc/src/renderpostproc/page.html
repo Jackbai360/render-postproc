@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Multi-camera render post-processing · Results report</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f6;color:#142535;font:15px/1.6 system-ui,"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1190px;margin:auto;padding:40px 30px 56px}
+header{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;margin:0 0 28px}
+h1,h2,p{margin:0}h1{font-size:clamp(24px,3.2vw,36px);letter-spacing:-1px}h2{font-size:20px}small,.muted{color:#536575;font-size:13px}
+.kicker{color:#137263;font-weight:650;letter-spacing:.07em;font-size:13px;margin-bottom:5px}
+.links,.switch,.toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.toolbar{justify-content:space-between;margin:15px 0}
+.switch{background:#e2e9eb;padding:4px;border-radius:10px;gap:3px}
+a{color:#145c84;text-underline-offset:4px} .links a{font-size:13px}
+button,select{font:inherit;font-size:14px;cursor:pointer;border:0;background:none;border-radius:7px;padding:7px 13px;color:#314d60}
+button[aria-pressed="true"]{color:white;background:#183e50;font-weight:650}button:hover:not([aria-pressed="true"]){background:#d3dfe4}
+select{background:white;border:1px solid #c6d4db}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:14px 0}
+.metric,section{background:white;border:1px solid #dae3e7;border-radius:14px}
+.metric{padding:15px 20px} .metric b{display:block;font-size:28px;color:#0c6c5a;line-height:1.45}
+section{padding:20px;margin-top:15px;overflow:hidden}.scroll{overflow-x:auto}
+table{width:100%;font-size:14px;border-collapse:collapse;text-align:right;white-space:nowrap}
+th,td{padding:12px 10px;border-bottom:1px solid #e5ecee}th{font-size:13px;color:#516471;font-weight:550;background:#f7f9fa}
+th:first-child,td:first-child{text-align:left}tr:last-child td{border-bottom:none}tr.active td{background:#edf7f6}
+td button{font-weight:650;padding:1px 5px;color:#164f75}td b{color:#0b6854}
+.good,.bad{display:inline-block;padding:1px 9px;border-radius:5px;font-size:13px;background:#def2eb;color:#12614d}
+.bad{color:#935021;background:#fff0df}
+.note{padding:14px 0 0;color:#516471;font-size:13px} .focus{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:12px}
+.rule{padding:16px 20px;border-left:3px solid #267867;background:#eaf4f1;margin-top:18px;font-size:14px}
+footer{padding-top:25px;font-size:13px;line-height:2;color:#445e6e}
+@media(max-width:740px){main{padding:24px 12px}section{padding:14px}.metrics{gap:6px}.metric{padding:9px}.metric b{font-size:20px}.metric small{font-size:11px}.metric span{font-size:12px}button{padding:7px 10px}th,td{padding:11px 8px}header{gap:10px;margin-bottom:14px}}
+</style></head><body><main>
+<header><div><p class="kicker">Render post-processing · __MODE__</p><h1>Multi-camera render post-processing results</h1>
+<p class="muted">__SCENES__ scenes · fixed reference assets · 599 frames, 30 fps</p></div>
+<div class="links"><a href="%E9%80%90%E7%9B%B8%E4%BD%8D%E6%A0%B8%E9%AA%8C.csv">Re-check data</a><a href="%E9%80%90%E7%9B%B8%E6%9C%BA%E8%AF%8A%E6%96%AD.csv">Per-camera data</a><a href="run.json">Run environment</a></div></header>
+<div class="toolbar"><div class="switch" id="cams" role="group" aria-label="Camera set"><button data-value="4">Front/left/right/rear · 4-way</button><button data-value="7">All pairs · 7-way</button></div>
+<div class="switch" id="phases" role="group" aria-label="Sampling phase"><button data-value="0">Worst of 3 phases</button><button data-value="1">P0</button><button data-value="2">P1</button><button data-value="3">P2</button></div></div>
+<div class="metrics" aria-live="polite" id="metrics"></div>
+<section><h2>Scores after merging cameras</h2><p class="muted" id="sample"></p>
+<div class="scroll"><table id="major"></table></div>
+<p class="note">The joint column uses this re-check; the control column uses the baseline record. Each cell is M0 / M1. The worst value is the maximum over the three phases. Click a scene name to view per-camera results.</p>
+</section>
+<section><div class="focus"><h2>Per-camera breakdown</h2><select aria-label="View scene" id="scene"></select><a id="source">Original render mosaic</a></div>
+<div class="scroll"><table id="single"></table></div>
+<p class="note">Per-camera data comes from the final-video record and is cross-checked against this re-check. PSNR is computed against the original render of the same camera; max change is measured per 8-bit RGB channel. Click a camera to open its lossless file; if your browser does not support RGB encoding, open it in a local player.</p>
+</section>
+<div class="rule">The 4-way version fixes front-view A and jointly processes left, right, and centre-rear. The 7-way version keeps these four and additionally processes front telephoto and rear left/right views. Within each phase, a 16-frame clip is generated independently for each camera, and one distribution distance is computed after merging features. The merged score does not include camera direction labels and cannot replace per-camera quality and cross-view consistency checks.</div>
+<footer>The same reference set and scoring network are used for optimization and re-check. Merged results correspond only to per-camera lossless files and the specified protocol. Construction access road retains the original vehicles; the source-manifest production check for overcast multi-lane failed, so this page reports 2D metrics only.</footer>
+</main>
+<script>
+const rows=__DATA__;
+const $=id=>document.getElementById(id);
+let cams=4,p=0,sel=0;
+const ok=r=>r.m0<30&&r.m1<300;
+const pass=r=>ok(r)?'<span class="good">Pass</span>':'<span class="bad">Fail</span>';
+const n=x=>x.toFixed(2);
+const pair=r=>n(r.m0)+' / '+n(r.m1);
+const headline=a=>'<thead><tr>'+a.map(h=>'<th scope="col">'+h+'</th>').join('')+'</tr></thead>';
+$('scene').innerHTML=rows.map((s,i)=>'<option value="'+i+'">'+s.title+'</option>').join('');
+function paint(){
+ document.querySelectorAll('button[data-value]').forEach(b=>b.setAttribute('aria-pressed',+(b.dataset.value)===(b.parentElement.id==='cams'?cams:p)));
+ const list=rows.map(s=>s.views[cams]['G3'][p]);
+ const count=rows.flatMap(s=>p?[s.views[cams]['G3'][p]]:s.views[cams]['G3'].slice(1));
+ const card=(label,value,sub)=>'<div class="metric"><span>'+label+'</span><b>'+value+'</b><small>'+sub+'</small></div>';
+ $('metrics').innerHTML=card('Joint phases passed',count.filter(ok).length+' / '+count.length,'judged on unrounded values')+['m0','m1'].map(k=>{const value=Math.max(...list.map(r=>r[k])); const i=list.findIndex(r=>r[k]===value);return card('Highest '+k.toUpperCase(),value.toFixed(4),rows[i].title+' · limit < '+(k==='m0'?30:300))}).join('');
+ $('sample').textContent='Images per side '+(p?String((p===3?199:200)*cams):[200,200,199].map(x=>x*cams).join(' / '))+' · per phase '+(cams*12)+' full video clips.';
+ const stages=Object.keys(rows[0].views[cams]);
+ $('major').innerHTML=headline(['Scene',...stages,'Joint result'])+'<tbody>'+rows.map((s,i)=>'<tr class="'+(sel===i?'active':'')+'"><td><button data-scene="'+i+'">'+s.title+'</button></td>'+stages.map(k=>{const r=s.views[cams][k][p];return '<td>'+(k==='G3'?'<b>'+pair(r)+'</b>':pair(r))+'</td>'}).join('')+'<td>'+pass(list[i])+'</td></tr>').join('')+'</tbody>';
+ const r=rows[sel];$('scene').value=sel;$('source').hidden=!r.source;$('source').href=r.source;
+ $('single').innerHTML=headline(['Camera / lossless video','Per-camera M0','Per-camera M1','Per-camera result','PSNR (dB)','Max change'])+'<tbody>'+r.cameras.filter(d=>cams===7||[2,3,4,7].includes(d.id)).map(d=>{let t=d.scores[p];return '<tr><td><a href="'+d.file+'">C'+d.id+' · '+d.role+'</a></td><td>'+n(t.m0)+'</td><td>'+n(t.m1)+'</td><td>'+pass(t)+'</td><td>'+n(d.psnr)+'</td><td>'+d.vmax+' levels</td></tr>'}).join('')+'</tbody>';
+}
+$('cams').onclick=e=>{if(e.target.dataset.value){cams=+e.target.dataset.value;paint()}};
+$('phases').onclick=e=>{if(e.target.dataset.value){p=+e.target.dataset.value;paint()}};
+$('major').onclick=e=>{if(e.target.dataset.scene){sel=+e.target.dataset.scene;paint()}};
+$('scene').onchange=e=>{sel=+e.target.value;paint()};paint();
+</script></body></html>

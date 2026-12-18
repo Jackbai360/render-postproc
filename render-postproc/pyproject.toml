@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "render-postproc"
+version = "0.1.0"
+description = "Offline video rendering post-processing toolkit"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+license = { text = "Proprietary" }
+dependencies = []
+
+[project.scripts]
+render-postproc = "renderpostproc.cli:main"
+render-postproc-front = "renderpostproc.cli:front"
+render-postproc-compare = "renderpostproc.compare:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+packages = ["renderpostproc"]
+include-package-data = true
+
+[tool.setuptools.package-data]
+renderpostproc = [
+    "assets.json",
+    "page.html",
+    "main_worker.py",
+    "main_combined.py",
+    "front/*",
+    "models/*",
+    "models/s0/*",
+    "lib/_q/*",
+    "lib/_e/*",
+]
